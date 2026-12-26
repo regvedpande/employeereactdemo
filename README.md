@@ -1,8 +1,21 @@
+![Employee Management — REACT WORKSPACE](docs/portfolio/cover.svg)
+
 # Employee Management | React Client
 
-**React · TypeScript · Vite**
+`React` &nbsp; `TypeScript` &nbsp; `Vite`
 
 Employee operations dashboard with authentication screens, employee management, attendance and report downloads.
+
+[Start here](#start-here) · [✨ Key Features](#key-features) · [🛠️ Tech Stack](#tech-stack) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Web client | What to explore |
+| :--- | :--- |
+| **Authentication screens** | Attendance |
+| **Report downloads** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,16 +23,16 @@ Pair with the [ASP.NET Core API](https://github.com/regvedpande/EmployeeManager)
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [pages](employee-frontend/src/pages) |
-| Implementation reference | [components](employee-frontend/src/components) |
-| Implementation reference | [AuthContext.tsx](employee-frontend/src/context/AuthContext.tsx) |
-| Additional reference | [api.ts](employee-frontend/src/services/api.ts) |
+| Start with | [pages](employee-frontend/src/pages) |
+| Implementation | [components](employee-frontend/src/components) |
+| Implementation | [AuthContext.tsx](employee-frontend/src/context/AuthContext.tsx) |
+| Reference | [api.ts](employee-frontend/src/services/api.ts) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 This repository contains the **frontend application** for the Employee Management System (EMS).
 It is built using **React + TypeScript** and provides a **modern dashboard UI** for managing employees, attendance, and reports.
@@ -173,3 +186,7 @@ This project was built as a **real-world, production-style frontend** suitable f
 If you found this project useful, feel free to ⭐ the repository.
 
 ---
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
