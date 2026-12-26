@@ -1,0 +1,12 @@
+{
+  "installCommand": "npm --prefix employee-frontend ci --include=dev",
+  "buildCommand": "npm --prefix employee-frontend run build",
+  "outputDirectory": "employee-frontend/dist",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/((?!assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
