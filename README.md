@@ -2,6 +2,8 @@
 
 # Employee Management | React Client
 
+[![CI checks](https://github.com/regvedpande/employeereactdemo/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/employeereactdemo/actions/workflows/ci-checks.yml)
+
 `React` &nbsp; `TypeScript` &nbsp; `Vite`
 
 Employee operations dashboard with authentication screens, employee management, attendance and report downloads.
