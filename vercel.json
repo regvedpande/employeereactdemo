@@ -1,12 +1,5 @@
 {
-  "installCommand": "npm --prefix employee-frontend ci --include=dev",
-  "buildCommand": "npm --prefix employee-frontend run build",
-  "outputDirectory": "employee-frontend/dist",
-  "framework": null,
-  "rewrites": [
-    {
-      "source": "/((?!assets/).*)",
-      "destination": "/index.html"
-    }
-  ]
+  "installCommand": "if [ -f employee-frontend/package.json ]; then npm --prefix employee-frontend ci --include=dev; else npm ci --include=dev; fi",
+  "buildCommand": "if [ -f employee-frontend/package.json ]; then npm --prefix employee-frontend run build && cp -R employee-frontend/dist ./dist; else npm run build; fi",
+  "outputDirectory": "dist"
 }
